@@ -1,0 +1,227 @@
+
+.admin-body{
+min-height:100vh;
+background:#f4f1ef
+}
+
+[hidden]{
+display:none!important
+}
+
+.admin-header{
+height:75px;
+padding:0 7%;
+display:flex;
+align-items:center;
+justify-content:space-between;
+background:#0b0b0f;
+color:white
+}
+
+.back-store{
+font-size:10px;
+color:#d8c6cc
+}
+
+.admin-wrap{
+max-width:1160px;
+margin:55px auto;
+padding:0 24px
+}
+
+.admin-panel{
+background:white;
+border:1px solid #e8e2e0;
+padding:28px;
+box-shadow:0 12px 35px #20131608
+}
+
+.login-panel{
+max-width:440px;
+margin:65px auto
+}
+
+.admin-panel h1,
+.dashboard-title h1{
+font:500 38px var(--serif);
+margin:0 0 10px
+}
+
+.admin-panel h1 em,
+.dashboard-title h1 em{
+color:#bd8997
+}
+
+.admin-panel h2{
+font:600 22px var(--serif);
+margin:0 0 22px
+}
+
+.admin-muted{
+font-size:11px;
+color:#888;
+line-height:1.7
+}
+
+.admin-panel form label{
+display:block;
+font-size:10px;
+color:#666;
+margin:15px 0
+}
+
+.admin-panel input:not([type=checkbox]),
+.admin-panel select,
+.admin-panel textarea{
+display:block;
+width:100%;
+margin-top:7px;
+padding:12px;
+border:1px solid #ded8d6;
+background:#fcfbfa;
+outline-color:#b78391;
+font:11px var(--sans)
+}
+
+.admin-panel input[type=file]{
+padding:9px
+}
+
+.admin-panel form .button{
+width:100%;
+margin-top:8px
+}
+
+.button-dark{
+background:#111;
+color:white
+}
+
+.button-dark:hover{
+background:#a47684
+}
+
+.admin-hint{
+display:block;
+color:#999;
+font-size:9px;
+line-height:1.7;
+margin-top:20px
+}
+
+.form-message{
+font-size:10px;
+line-height:1.6;
+color:#a45e6e;
+min-height:14px
+}
+
+.dashboard-title{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:28px
+}
+
+.admin-columns{
+display:grid;
+grid-template-columns:minmax(280px,.8fr) minmax(400px,1.2fr);
+gap:22px
+}
+
+.check-label{
+display:flex!important;
+align-items:center;
+gap:8px
+}
+
+.check-label input{
+accent-color:#111
+}
+
+.inventory-heading{
+display:flex;
+align-items:center;
+justify-content:space-between
+}
+
+.small-button{
+border:1px solid #ddd;
+background:white;
+padding:8px 12px;
+font-size:9px;
+cursor:pointer
+}
+
+.admin-products{
+display:grid;
+gap:10px
+}
+
+.admin-product{
+display:grid;
+grid-template-columns:58px 1fr auto;
+align-items:center;
+gap:12px;
+border-top:1px solid #eee;
+padding:12px 0
+}
+
+.admin-product img{
+width:58px;
+height:62px;
+object-fit:cover;
+background:#eee
+}
+
+.admin-product strong{
+font:600 14px var(--serif);
+display:block
+}
+
+.admin-product small{
+font-size:9px;
+color:#888;
+display:block;
+margin-top:5px
+}
+
+.admin-product-actions{
+display:flex;
+flex-direction:column;
+gap:6px
+}
+
+.admin-product-actions button{
+border:1px solid #ddd;
+background:white;
+padding:6px 8px;
+font-size:8px;
+cursor:pointer
+}
+
+.admin-product-actions button.delete{
+color:#a44;
+border-color:#e8d6d6
+}
+
+.status-pill{
+display:inline-block;
+padding:4px 7px;
+background:#eee;
+font-size:8px;
+margin-top:5px
+}
+
+.status-pill.live{
+background:#e7f2e9;
+color:#286b38
+}
+
+@media(max-width:800px){
+.admin-wrap{margin:30px auto}
+.admin-columns{grid-template-columns:1fr}
+.dashboard-title{align-items:flex-start;gap:12px}
+.dashboard-title h1{font-size:31px}
+.admin-panel{padding:22px}
+}
