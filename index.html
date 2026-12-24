@@ -1,0 +1,311 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09090d">
+  <meta name="description" content="Shop beautiful press-on nails, custom nail sets and trendy designs at Ria Nail Baddie, Kireka, Uganda.">
+  <title>Ria Nail Baddie | Press-On Nails Specialist</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+
+<div class="announcement">
+  RIA NAIL BADDIE <span>•</span> NAILS THAT SPEAK
+</div>
+
+<header class="site-header">
+  <a class="brand" href="#">
+    <span class="brand-mark">R</span>
+    <span>
+      <strong>RIA</strong>
+      <small>NAIL BADDIE</small>
+    </span>
+  </a>
+
+  <nav class="desktop-nav">
+    <a href="#shop">Shop</a>
+    <a href="#about">Our story</a>
+    <a href="#how">How to order</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <button class="cart-button" id="cart-open">
+    <span>Bag</span>
+    <b id="cart-count">0</b>
+  </button>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow">
+      <span class="sparkle">✦</span>
+      PRESS-ON NAILS SPECIALIST
+    </p>
+
+    <h1>Your nails.<br><em>Your statement.</em></h1>
+
+    <p class="hero-intro">
+      Meet your next favourite set. From everyday elegance to bold
+      statement nails, find a look that feels like you.
+    </p>
+
+    <div class="hero-actions">
+      <a class="button button-light" href="#shop">
+        Shop the collection <span>↗</span>
+      </a>
+      <a class="text-link" href="https://wa.me/256742233096"
+         target="_blank" rel="noopener">
+        Chat with us
+      </a>
+    </div>
+
+    <div class="hero-note">
+      <span class="tiny-star">✦</span>
+      Custom sets • Trend-led designs • Easy application
+    </div>
+  </div>
+
+  <div class="hero-art">
+    <div class="hero-image-frame">
+      <img
+        src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=1100&q=85"
+        alt="Elegant glossy manicure close-up">
+
+      <div class="image-stamp">
+        <span>RIA</span>
+        <small>NAIL BADDIE</small>
+      </div>
+    </div>
+
+    <div class="floating-tag">
+      LOOK GOOD<br>
+      <i>FEEL CONFIDENT</i> ♡
+    </div>
+
+    <div class="hero-side-note">
+      NAILS THAT<br>SPEAK.
+    </div>
+  </div>
+</section>
+
+<section class="trust-strip">
+  <div>
+    <span>✦</span>
+    <strong>Trendy designs</strong>
+    <small>Fresh looks, always</small>
+  </div>
+
+  <div>
+    <span>✧</span>
+    <strong>Custom sets</strong>
+    <small>Made for your style</small>
+  </div>
+
+  <div>
+    <span>♡</span>
+    <strong>Easy application</strong>
+    <small>Beauty made simple</small>
+  </div>
+
+  <div>
+    <span>✦</span>
+    <strong>Made to impress</strong>
+    <small>Details matter</small>
+  </div>
+</section>
+
+<section class="shop-section section-pad" id="shop">
+  <div class="section-heading">
+    <div>
+      <p class="eyebrow">THE RIA EDIT</p>
+      <h2>Find your <em>set.</em></h2>
+    </div>
+
+    <p>
+      Beautiful nails for every mood, moment and
+      main-character entrance.
+    </p>
+  </div>
+
+  <div class="shop-tools">
+    <div class="category-tabs" id="category-tabs">
+      <button class="active" data-category="All">All nails</button>
+      <button data-category="Classic">Classic</button>
+      <button data-category="French">French tips</button>
+      <button data-category="Glam">Glam</button>
+      <button data-category="Custom">Custom sets</button>
+    </div>
+
+    <label class="search-box">
+      <span>⌕</span>
+      <input id="product-search" type="search"
+             placeholder="Search nail sets...">
+    </label>
+  </div>
+
+  <div id="product-grid" class="product-grid">
+    <div class="loading-state">
+      Loading the collection<span>✦</span>
+    </div>
+  </div>
+
+  <p class="store-note">
+    Prices are shown in Ugandan Shillings (UGX).
+    Custom requests are welcome on WhatsApp.
+  </p>
+</section>
+
+<section class="feature-band" id="about">
+  <div class="feature-photo">
+    <img
+      src="https://images.unsplash.com/photo-1610992015732-2449b76344bc?auto=format&fit=crop&w=1000&q=85"
+      alt="Pink nail art detail">
+  </div>
+
+  <div class="feature-copy">
+    <p class="eyebrow">A LITTLE ABOUT US</p>
+
+    <h2>Good nails.<br><em>Good energy.</em></h2>
+
+    <p>
+      At Ria Nail Baddie, we believe your nails are part
+      of your personal style. Explore press-on nails,
+      statement designs and custom sets made to help
+      you show up with confidence.
+    </p>
+
+    <a class="button button-outline"
+       href="https://wa.me/256742233096?text=Hello%20Ria%20Nail%20Baddie"
+       target="_blank" rel="noopener">
+      Talk to Ria <span>↗</span>
+    </a>
+  </div>
+</section>
+
+<section class="how-section section-pad" id="how">
+  <div class="section-heading centered">
+    <div>
+      <p class="eyebrow">SIMPLE & EASY</p>
+      <h2>How to <em>order.</em></h2>
+    </div>
+  </div>
+
+  <div class="steps">
+    <article>
+      <span>01</span>
+      <h3>Choose your set</h3>
+      <p>Browse the store and add your favourite nail designs to your bag.</p>
+    </article>
+
+    <article>
+      <span>02</span>
+      <h3>Review your bag</h3>
+      <p>Check your selections and add your name or any sizing/custom notes.</p>
+    </article>
+
+    <article>
+      <span>03</span>
+      <h3>Send on WhatsApp</h3>
+      <p>Your order summary opens in WhatsApp. Send it to confirm your order.</p>
+    </article>
+  </div>
+</section>
+
+<section class="contact-band" id="contact">
+  <div>
+    <p class="eyebrow">READY FOR YOUR NEXT SET?</p>
+    <h2>Let's make it <em>pretty.</em></h2>
+    <p>Questions, custom designs or help choosing? Send us a message.</p>
+  </div>
+
+  <a class="button button-light"
+     href="https://wa.me/256742233096"
+     target="_blank" rel="noopener">
+    WhatsApp Ria <span>↗</span>
+  </a>
+</section>
+
+</main>
+
+<footer class="footer">
+  <a class="brand footer-brand" href="#">
+    <span class="brand-mark">R</span>
+    <span>
+      <strong>RIA</strong>
+      <small>NAIL BADDIE</small>
+    </span>
+  </a>
+
+  <p>Kireka, Uganda · Press-On Nails Specialist</p>
+
+  <div class="socials">
+    <a href="https://instagram.com/RIA60609">Instagram</a>
+    <a href="https://tiktok.com/@mariam2ria">TikTok</a>
+    <a href="https://wa.me/256742233096">WhatsApp</a>
+  </div>
+
+  <small class="copyright">
+    © <span id="year"></span> Ria Nail Baddie. All rights reserved.
+  </small>
+</footer>
+
+<div class="cart-overlay" id="cart-overlay"></div>
+
+<aside class="cart-drawer" id="cart-drawer" aria-hidden="true">
+  <div class="cart-head">
+    <div>
+      <p class="eyebrow">YOUR SELECTION</p>
+      <h2>Your bag <em id="cart-title-count">(0)</em></h2>
+    </div>
+    <button id="cart-close" class="close-button">×</button>
+  </div>
+
+  <div id="cart-items" class="cart-items">
+    <p class="empty-cart">Your bag is waiting for something pretty.</p>
+  </div>
+
+  <div class="cart-bottom">
+    <div class="cart-total">
+      <span>Subtotal</span>
+      <strong id="cart-total">UGX 0</strong>
+    </div>
+
+    <label class="checkout-label">
+      Your name
+      <input id="customer-name" type="text" placeholder="Enter your name">
+    </label>
+
+    <label class="checkout-label">
+      Order notes / nail sizes
+      <textarea id="customer-notes" rows="2"
+        placeholder="Add sizes, colour requests or delivery questions..."></textarea>
+    </label>
+
+    <button class="button button-dark checkout-button"
+            id="checkout-button">
+      Send order on WhatsApp <span>↗</span>
+    </button>
+
+    <small class="secure-note">
+      Your order is sent directly to Ria Nail Baddie on WhatsApp.
+    </small>
+  </div>
+</aside>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
