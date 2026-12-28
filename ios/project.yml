@@ -1,0 +1,28 @@
+
+name: RIANailBaddie
+
+options:
+  bundleIdPrefix: com.abelsegawa
+  deploymentTarget:
+    iOS: "16.0"
+
+settings:
+  base:
+    PRODUCT_BUNDLE_IDENTIFIER: com.abelsegawa.rianailbaddie
+    SWIFT_VERSION: "5.0"
+    IPHONEOS_DEPLOYMENT_TARGET: "16.0"
+    TARGETED_DEVICE_FAMILY: "1"
+    GENERATE_INFOPLIST_FILE: YES
+    INFOPLIST_KEY_CFBundleDisplayName: "RIA Nail Baddie"
+    INFOPLIST_KEY_UILaunchScreen_Generation: YES
+    CODE_SIGN_STYLE: Manual
+
+targets:
+  RIANailBaddie:
+    type: application
+    platform: iOS
+    sources:
+      - path: RIANailBaddie
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.abelsegawa.rianailbaddie
