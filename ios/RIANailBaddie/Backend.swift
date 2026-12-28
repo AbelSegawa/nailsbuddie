@@ -3,7 +3,7 @@ import Foundation
 
 enum RIAConfig {
     static let url = "https://abxgtgvktzlgfejdadtj.supabase.co"
-    static let key = "YOUR_SUPABASE_PUBLISHABLE_KEY"
+    static let key = "sb_publishable_Aal7_U4FlMeF0eAfwx3qsw_-bg6nPeU"
 }
 
 struct RIASession: Codable {
