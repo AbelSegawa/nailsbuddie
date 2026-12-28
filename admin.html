@@ -1,164 +1,154 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#0b0b0f">
 
-<title>Ria Nail Baddie | Admin</title>
+  <title>Ria Nail Baddie | Admin</title>
 
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
 
-<link rel="stylesheet" href="styles.css">
-<link rel="stylesheet" href="admin.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="admin.css">
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script src="config.js"></script>
-<script src="admin.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script src="admin.js" defer></script>
 </head>
 
 <body class="admin-body">
 
-<header class="admin-header">
-  <a href="index.html" class="brand">
-    <span class="brand-mark">R</span>
-    <span>
-      <strong>RIA</strong>
-      <small>STORE ADMIN</small>
-    </span>
-  </a>
+  <header class="admin-header">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">R</span>
+      <span>
+        <strong>RIA</strong>
+        <small>STORE ADMIN</small>
+      </span>
+    </a>
 
-  <a href="index.html" class="back-store">← View store</a>
-</header>
+    <a href="index.html" class="back-store">← View store</a>
+  </header>
 
-<main class="admin-wrap">
+  <main class="admin-wrap">
 
-  <section id="login-panel" class="admin-panel login-panel">
+    <section id="login-panel" class="admin-panel login-panel">
+      <p class="eyebrow">PRIVATE ADMINISTRATION</p>
+      <h1>Store <em>admin.</em></h1>
 
-    <p class="eyebrow">PRIVATE ADMINISTRATION</p>
-    <h1>Store <em>admin.</em></h1>
+      <p class="admin-muted">
+        Sign in using your authorised administrator account.
+      </p>
 
-    <p class="admin-muted">
-      Sign in using your authorised administrator account.
-    </p>
+      <form id="login-form">
+        <label for="email">
+          Email address
+          <input id="email" type="email" required autocomplete="username" placeholder="Admin email">
+        </label>
 
-    <form id="login-form">
+        <label for="password">
+          Password
+          <input id="password" type="password" required autocomplete="current-password" placeholder="Password">
+        </label>
 
-      <label>
-        Email address
-        <input id="email" type="email" required autocomplete="username" placeholder="Admin email">
-      </label>
+        <button class="button button-dark" type="submit" id="login-button">
+          SIGN IN SECURELY <span>↗</span>
+        </button>
+      </form>
 
-      <label>
-        Password
-        <input id="password" type="password" required autocomplete="current-password" placeholder="Password">
-      </label>
+      <p id="login-message" class="form-message" role="alert"></p>
 
-      <button class="button button-dark" type="submit" id="login-button">
-        SIGN IN SECURELY ↗
-      </button>
+      <small class="admin-hint">
+        Access is restricted to approved store administrators.
+      </small>
+    </section>
 
-    </form>
+    <section id="dashboard" hidden>
+      <div class="dashboard-title">
+        <div>
+          <p class="eyebrow">RIA NAIL BADDIE</p>
+          <h1>Manage your <em>store.</em></h1>
+          <p id="admin-email" class="admin-muted"></p>
+        </div>
 
-    <p id="login-message" class="form-message"></p>
-
-    <small class="admin-hint">
-      Access is restricted to approved store administrators.
-    </small>
-
-  </section>
-
-  <section id="dashboard" hidden>
-
-    <div class="dashboard-title">
-      <div>
-        <p class="eyebrow">RIA NAIL BADDIE</p>
-        <h1>Manage your <em>store.</em></h1>
-        <p id="admin-email" class="admin-muted"></p>
+        <button type="button" class="button button-outline" id="sign-out">
+          SIGN OUT
+        </button>
       </div>
 
-      <button class="button button-outline" id="sign-out">
-        SIGN OUT
-      </button>
-    </div>
+      <div class="admin-columns">
 
-    <div class="admin-columns">
+        <section class="admin-panel">
+          <p class="eyebrow">PRODUCT MANAGEMENT</p>
+          <h2>Add a new product</h2>
 
-      <section class="admin-panel">
+          <form id="product-form">
+            <label for="p-name">
+              Product name
+              <input id="p-name" maxlength="90" required placeholder="e.g. Pink French Tips">
+            </label>
 
-        <p class="eyebrow">PRODUCT MANAGEMENT</p>
-        <h2>Add a new product</h2>
+            <label for="p-price">
+              Price (UGX)
+              <input id="p-price" type="number" min="0" step="100" required placeholder="25000">
+            </label>
 
-        <form id="product-form">
+            <label for="p-category">
+              Category
+              <select id="p-category">
+                <option value="Classic">Classic</option>
+                <option value="French">French</option>
+                <option value="Glam">Glam</option>
+                <option value="Custom">Custom</option>
+              </select>
+            </label>
 
-          <label>
-            Product name
-            <input id="p-name" maxlength="90" required placeholder="e.g. Pink French Tips">
-          </label>
+            <label for="p-description">
+              Product description
+              <textarea id="p-description" rows="3" maxlength="350" placeholder="Describe your nail design..."></textarea>
+            </label>
 
-          <label>
-            Price (UGX)
-            <input id="p-price" type="number" min="0" step="100" required placeholder="25000">
-          </label>
+            <label for="p-image">
+              Product image
+              <input id="p-image" type="file" accept="image/jpeg,image/png,image/webp" required>
+            </label>
 
-          <label>
-            Category
-            <select id="p-category">
-              <option value="Classic">Classic</option>
-              <option value="French">French</option>
-              <option value="Glam">Glam</option>
-              <option value="Custom">Custom</option>
-            </select>
-          </label>
+            <label class="check-label" for="p-active">
+              <input id="p-active" type="checkbox" checked>
+              Publish immediately on the website
+            </label>
 
-          <label>
-            Product description
-            <textarea id="p-description" rows="3" maxlength="350" placeholder="Describe your nail design..."></textarea>
-          </label>
+            <button class="button button-dark" type="submit" id="save-product">
+              UPLOAD PRODUCT
+            </button>
 
-          <label>
-            Product image
-            <input id="p-image" type="file" accept="image/jpeg,image/png,image/webp" required>
-          </label>
+            <p id="product-message" class="form-message" role="status"></p>
+          </form>
+        </section>
 
-          <label class="check-label">
-            <input id="p-active" type="checkbox" checked>
-            Publish immediately on the website
-          </label>
+        <section class="admin-panel inventory-panel">
+          <div class="inventory-heading">
+            <div>
+              <p class="eyebrow">YOUR COLLECTION</p>
+              <h2>Store inventory</h2>
+            </div>
 
-          <button class="button button-dark" type="submit" id="save-product">
-            UPLOAD PRODUCT
-          </button>
-
-          <p id="product-message" class="form-message"></p>
-
-        </form>
-
-      </section>
-
-      <section class="admin-panel inventory-panel">
-
-        <div class="inventory-heading">
-          <div>
-            <p class="eyebrow">YOUR COLLECTION</p>
-            <h2>Store inventory</h2>
+            <button type="button" id="refresh-products" class="small-button">Refresh</button>
           </div>
 
-          <button id="refresh-products" class="small-button">Refresh</button>
-        </div>
+          <div id="admin-products" class="admin-products">
+            <p class="admin-muted">Loading products...</p>
+          </div>
+        </section>
 
-        <div id="admin-products" class="admin-products">
-          <p class="admin-muted">Loading products...</p>
-        </div>
+      </div>
+    </section>
 
-      </section>
-
-    </div>
-
-  </section>
-
-</main>
+  </main>
 
 </body>
 </html>
